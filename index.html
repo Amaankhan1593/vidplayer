@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="progress.css">
+    <script src="https://kit.fontawesome.com/7d4551f37b.js" crossorigin="anonymous"></script>
+    <title>Video Player</title>
+</head>
+<body>
+    <h1>Custom Video Player</h1>
+    <!-- This is the video player. Poster atrributes gives the thumbnail and src gives the location of the actual video-->
+    <video src="videos/Top Gun 2.mp4" id="video" class="screen" poster="image/topgun2.jpg" ></video>
+    <!-- Adding customs controls for the video player-->
+    <div class="controls">
+       <!-- This is the play button -->
+       <button class="btn" id="play">
+         <!-- font awesome play icon -->
+         <i class="fa fa-play fa-2x"></i>
+       </button>
+       <!-- This is the stop button -->
+       <button class="btn" id="stop">
+        <!-- font awesome stop icon -->
+        <i class="fa fa-stop fa-2x"></i>
+       </button>
+        <!-- this is the progress bar -->
+        <input type="range" id="progress" class="progress" min="0" max="100" step="0.1" value="0">
+        <!--This is the time duration-->
+         <span class="timestamp" id="timestamp">00:00</span>
+    </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
